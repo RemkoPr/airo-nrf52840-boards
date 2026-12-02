@@ -211,6 +211,12 @@ static const uint8_t SCK  = PIN_SPI_SCK;
 #define SERIAL2_TX			(digitalPinToPinName(RS485_TX))
 #define SERIAL2_RX			(digitalPinToPinName(RS485_RX))
 #define SerialRS485			Serial2
+// Defaults for the ArduinoRS485 library, so its global RS485 object works on this board as is.
+// /RE is wired to DE, so there is no separate RE pin.
+#define RS485_SERIAL_PORT		Serial2
+#define RS485_DEFAULT_TX_PIN		RS485_TX
+#define RS485_DEFAULT_DE_PIN		RS485_DE
+#define RS485_DEFAULT_RE_PIN		(-1)
 
 #define SERIAL_CDC			1
 #define HAS_UNIQUE_ISERIAL_DESCRIPTOR
