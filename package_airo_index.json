@@ -11,8 +11,8 @@
           "category": "AIRO",
           "url": "https://github.com/RemkoPr/airo-nrf52840-boards/raw/main/releases/airo-nrf52840-boards-1.3.0.zip",
           "archiveFileName": "airo-nrf52840-boards-1.3.0.zip",
-          "checksum": "SHA-256:fbd5bdd668e62cde70bc9270e99a98444c591838f42f2217a7b93ec6f7f203a3",
-          "size": "18307373",
+          "checksum": "SHA-256:7812901f02745b7ad515d8a578967805ecc14f2f712cc99917f57922b2fdc5dd",
+          "size": "18307420",
           "boards": [
             {
               "name": "Halberd (I/O coupling)"

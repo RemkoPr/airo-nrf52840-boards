@@ -55,7 +55,7 @@ extern "C" unsigned int PINCOUNT_fn();
  *
  *   0..3    D0..D3      servo/head lines, 3V3 side of U3/U4 level shifters
  *                       -> J15.1..4 = S0..S3 at 5V. Out / PWM / UART.
- *   4       D4          J7.3, Q9 can sink it (see SERVO_BUS_TX), push-pull HIGH is guarded
+ *   4       D4          J7.3 = SERVO_BUS_RX, Q9 can sink it (see SERVO_BUS_TX), push-pull HIGH is guarded
  *   5,6     D5,D6       I2C2: J7.2 = SCL2, J7.1 = SDA2        (ODS had these swapped)
  *   7..13   D7..D13     plain 3V3 tool I/O on J8 (D7 P1.13, D8 P1.12, D9 P1.11,
  *                       D10 P1.10, D11 P1.03, D12 P1.15, D13 P1.14)
@@ -156,6 +156,7 @@ static const uint8_t SCK  = PIN_SPI_SCK;
 #define RS485_DE            (32u)   // P0.22 -> U5 DE + /RE (RECEIVE when LOW, R24 pulls it LOW)
 #define RS485_TERM          (33u)   // P0.19 -> U6 SSR LED: HIGH = 120R between A/B. Never idle HIGH!
 #define SERVO_BUS_TX        (34u)   // P0.12 -> Q8/Q9 sink for D4. ACTIVE-LOW, idle HIGH via R23
+#define SERVO_BUS_RX        (D4)    // P0.27 = J7.3, the servo bus line itself (idles HIGH via R22); same pin as D4
 #define SPARE_4             (35u)   // P0.16  (module pad 4)  free GPIO. NOT ADC-capable (AINs are P0.02..05, P0.28..31)
 // NOTE: module pad 31 (schematic /Logic/VBUS_filtered) is a DEDICATED, non-GPIO VBUS sense
 // pin on the NINA-B301 - the firmware cannot read it. USB presence is inferred from the USB
