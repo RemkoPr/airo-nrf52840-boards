@@ -7,6 +7,63 @@
       	      	{
           "name": "IDLab-AIRO Boards",
           "architecture": "mbed_nano",
+          "version": "1.3.0",
+          "category": "AIRO",
+          "url": "https://github.com/RemkoPr/airo-nrf52840-boards/raw/main/releases/airo-nrf52840-boards-1.3.0.zip",
+          "archiveFileName": "airo-nrf52840-boards-1.3.0.zip",
+          "checksum": "SHA-256:fbd5bdd668e62cde70bc9270e99a98444c591838f42f2217a7b93ec6f7f203a3",
+          "size": "18307373",
+          "boards": [
+            {
+              "name": "Halberd (I/O coupling)"
+            },
+            {
+              "name": "AIRO Halberd v2"
+            },
+            {
+              "name": "AIRO Halberd v3"
+            },
+            {
+              "name": "PolyPiezo"
+            },
+            {
+              "name": "Smart Textile"
+            },
+            {
+              "name": "ObIn"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "arduino",
+              "name": "openocd",
+              "version": "0.11.0-arduino2"
+            },
+            {
+              "packager": "arduino",
+              "name": "arm-none-eabi-gcc",
+              "version": "7-2017q4"
+            },
+            {
+              "packager": "arduino",
+              "name": "bossac",
+              "version": "1.9.1-arduino2"
+            },
+            {
+              "packager": "arduino",
+              "version": "0.10.0-arduino1",
+              "name": "dfu-util"
+            },
+            {
+              "packager": "arduino",
+              "version": "1.0.6",
+              "name": "rp2040tools"
+            }
+          ]
+        },
+      	{
+          "name": "IDLab-AIRO Boards",
+          "architecture": "mbed_nano",
           "version": "1.2.0",
           "category": "AIRO",
           "url": "https://github.com/RemkoPr/airo-nrf52840-boards/raw/main/releases/airo-nrf52840-boards-1.2.0.zip",

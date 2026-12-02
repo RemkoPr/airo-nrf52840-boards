@@ -1,5 +1,5 @@
 export FLAVOUR="airo"
-export VARIANTS=("IO_COUPLING HALBERD_V2 POLY_PIEZO SMART_TEXTILE OBIN")
-export FQBNS=("iocoupling halberd_v2 polypiezo smarttextile obin")
+export VARIANTS=("IO_COUPLING HALBERD_V2 HALBERD_V3 POLY_PIEZO SMART_TEXTILE OBIN")
+export FQBNS=("iocoupling halberd_v2 halberd_v3 polypiezo smarttextile obin")
 export LIBRARIES=("PDM SPI Wire MRI USBHID USBMSD ThreadDebug Scheduler SFU Nano33BLE_System SocketWrapper MLC")
 export BOOTLOADERS=("nano33ble")

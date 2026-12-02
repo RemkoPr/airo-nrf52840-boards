@@ -25,6 +25,11 @@
 #include "mbed.h"
 #include "pinDefinitions.h"
 
+__attribute__((weak)) bool variantPinGuard(int pin, int level)
+{
+  return true;
+}
+
 void pinMode(PinName pin, PinMode mode)
 {
   pin_size_t idx = PinNameToIndex(pin);
@@ -51,6 +56,9 @@ void pinMode(PinName pin, PinMode mode)
 
 void pinMode(pin_size_t pin, PinMode mode)
 {
+  if (mode == OUTPUT && !variantPinGuard(pin, -1)) {
+    return;
+  }
   mbed::DigitalInOut* gpio = digitalPinToGpio(pin);
   if (gpio != NULL) {
     delete gpio;
@@ -91,6 +99,9 @@ void digitalWrite(PinName pin, PinStatus val)
 void digitalWrite(pin_size_t pin, PinStatus val)
 {
   if (pin >= PINS_COUNT) {
+    return;
+  }
+  if (!variantPinGuard(pin, val == HIGH ? 1 : 0)) {
     return;
   }
   mbed::DigitalInOut* gpio = digitalPinToGpio(pin);

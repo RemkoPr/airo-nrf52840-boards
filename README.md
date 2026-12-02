@@ -9,6 +9,8 @@ Currently unpublished variation of the Smart Textile board.
 ### Halberd (I/O Coupling)
 The Halberd coupling ([paper](https://doi.org/10.48550/arXiv.2309.05792), [repo](https://github.com/RemkoPr/airo-halberd)) is an enhancement of the [Robotiq I/O Coupling](https://blog.robotiq.com/robotiq-i/o-coupling-a-new-cable-management-solution), which is used to mount [Robotiq](https://robotiq.com/) grippers onto [Universal Robots](https://www.universal-robots.com/) robotic arms. It features power safety circuitry, such that the 24V output is disconnected when no gripper is attached, as well as a Nina B301 microcontroller, of which 8 analog pins and 15 digital pins are exposed. There are two I²C interfaces and one SPI interface, supported by specific digital pins. The board has a µUSB connector for convenient programming, a customisable RGB status LED indicator and an external 2.45GHz antenna.
 
+There are multiple revisions of Halberd available, the most recent one, selectable as AIRO Halberd v3, adds some extra functions, like an RS485 transceiver with switchable termination, serial servo bus support and since v2, the µUSB connector has been replaced by USB-C.
+
 ## Installation
 In your Arduino IDE, go to File > Preferences. In "Additional Boards Manager URLs", paste the following link:
 

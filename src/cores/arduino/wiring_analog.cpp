@@ -60,6 +60,9 @@ void analogWrite(pin_size_t pin, int val)
   if (pin >= PINS_COUNT) {
     return;
   }
+  if (!variantPinGuard(pin, val > 0 ? 1 : 0)) {
+    return;
+  }
 #ifdef DAC
   for (int i=0; i<NUM_ANALOG_OUTPUTS; i++) {
     if (digitalPinToPinName(pin) == g_AAnalogOutPinDescription[i].name) {

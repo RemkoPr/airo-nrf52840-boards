@@ -36,4 +36,10 @@ PinName digitalPinToPinName(pin_size_t P);
 
 int PinNameToIndex(PinName P);
 
+// Optional per-variant protection, called before pinMode(OUTPUT), digitalWrite and analogWrite
+// change a pin. level: 1 = about to drive high, 0 = about to drive low, -1 = becomes an output with
+// its current latch value. Return false to skip the operation. The core's default allows everything;
+// a variant overrides it (see HALBERD_V3).
+bool variantPinGuard(int pin, int level);
+
 #endif
