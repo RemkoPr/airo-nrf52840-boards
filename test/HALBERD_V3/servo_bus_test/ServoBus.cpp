@@ -2,12 +2,12 @@
 
 static NRF_UARTE_Type* const UART_BUS = NRF_UARTE1;
 
-void ServoBus::begin(unsigned long baud) {
-  digitalWrite(SERVO_BUS_TX, HIGH);                 // idle: sink off, D4 released
-  pinMode(SERVO_BUS_TX, OUTPUT);
+void ServoBus::begin(int txPin, int rxPin, unsigned long baud) {
+  digitalWrite(txPin, HIGH);                        // idle: sink off, bus released
+  pinMode(txPin, OUTPUT);
   UART_BUS->ENABLE = UARTE_ENABLE_ENABLE_Disabled;
-  UART_BUS->PSEL.TXD = digitalPinToPinName(SERVO_BUS_TX);
-  UART_BUS->PSEL.RXD = digitalPinToPinName(SERVO_BUS_RX);
+  UART_BUS->PSEL.TXD = digitalPinToPinName(txPin);
+  UART_BUS->PSEL.RXD = digitalPinToPinName(rxPin);
   UART_BUS->PSEL.RTS = 0xFFFFFFFF;
   UART_BUS->PSEL.CTS = 0xFFFFFFFF;
   UART_BUS->BAUDRATE = (uint32_t)((((uint64_t)baud << 32) / 16000000ULL + 0x800) & 0xFFFFF000ULL);

@@ -8,7 +8,7 @@
 // The HALBERD_V3 variant already points the library's RS485 object at the transceiver (Serial2,
 // DE pin = RS485_DE), so RS485.beginTransmission() / endTransmission() handle the driver enable.
 // RS485_TERM high switches 120 ohm between A and B.
-// Special lines:  /term on   /term off   (termination also switches itself off after 60 s)
+// Special lines:  /term on   /term off
 
 #include <ArduinoRS485.h>
 
@@ -66,5 +66,4 @@ void loop() {
       line += c;
     }
   }
-  if (termOn && millis() - termSince > 60000UL) setTermination(false);
 }

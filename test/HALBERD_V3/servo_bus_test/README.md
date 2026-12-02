@@ -1,6 +1,6 @@
 # Servo bus test (Halberd v3)
 
-Talks to a Feetech serial servo (SCS/STS protocol) over the servo bus on J7.3.
+Talks to a Feetech serial servo (SCS/STS protocol) over the servo bus on J7.3 (D4).
 
 ## What it does
 
@@ -21,7 +21,7 @@ Open the serial monitor at 115200 and type one letter:
 
 ## Files
 
-- `servo_bus_test.ino`: the test itself. It only calls `ping`, `readPosition` and `setPosition`.
+- `servo_bus_test.ino`: the test itself. It passes the bus pins to `bus.begin(SERVO_BUS_TX, SERVO_BUS_RX, baud)` and calls `ping`, `readPosition` and `setPosition`.
 - `ServoBus.h` / `ServoBus.cpp`: the bus driver. It runs the nRF52840 UARTE1 with DMA, builds the servo frames and checks the replies. You don't need to read it to use the test.
 
 ## How the bus works

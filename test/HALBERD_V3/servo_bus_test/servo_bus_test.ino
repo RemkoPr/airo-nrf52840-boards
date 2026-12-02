@@ -11,7 +11,7 @@ ServoBus bus;
 void setup() {
   Serial.begin(115200);
   while (!Serial) {}
-  bus.begin(SERVO_BAUD);
+  bus.begin(SERVO_BUS_TX, SERVO_BUS_RX, SERVO_BAUD);
   Serial.println("Servo bus test. p = ping, r = read position, + / - = move a little");
 }
 

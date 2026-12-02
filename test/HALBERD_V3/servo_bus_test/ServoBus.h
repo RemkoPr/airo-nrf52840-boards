@@ -10,7 +10,8 @@
 
 class ServoBus {
 public:
-  void begin(unsigned long baud = 1000000UL);
+  // txPin drives the sink (SERVO_BUS_TX), rxPin reads the bus (SERVO_BUS_RX = D4)
+  void begin(int txPin, int rxPin, unsigned long baud = 1000000UL);
 
   bool ping(uint8_t id);                        // true if the servo answered
   int  readPosition(uint8_t id);                // 0..4095, or -1 if there was no valid answer
