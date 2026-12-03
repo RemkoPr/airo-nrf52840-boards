@@ -1,15 +1,15 @@
 {
   "packages": [
-	{
-	"name": "idlab-airo",
-      	"websiteURL": "https://airo.ugent.be/",
-      	"platforms": [
-      	      	{
+    {
+      "name": "idlab-airo",
+      "websiteURL": "https://airo.ugent.be/",
+      "platforms": [
+        {
           "name": "IDLab-AIRO Boards",
           "architecture": "mbed_nano",
           "version": "1.3.0",
           "category": "AIRO",
-          "url": "https://github.com/RemkoPr/airo-nrf52840-boards/raw/main/releases/airo-nrf52840-boards-1.3.0.zip",
+          "url": "https://github.com/RemkoPr/airo-nrf52840-boards/releases/download/v1.3.0/airo-nrf52840-boards-1.3.0.zip",
           "archiveFileName": "airo-nrf52840-boards-1.3.0.zip",
           "checksum": "SHA-256:32f06b2c8136bde41fcee5915d9f5761f6c297ff2b1b3cd3c62b22907fbce583",
           "size": "18307536",
@@ -61,12 +61,12 @@
             }
           ]
         },
-      	{
+        {
           "name": "IDLab-AIRO Boards",
           "architecture": "mbed_nano",
           "version": "1.2.0",
           "category": "AIRO",
-          "url": "https://github.com/RemkoPr/airo-nrf52840-boards/raw/main/releases/airo-nrf52840-boards-1.2.0.zip",
+          "url": "https://github.com/RemkoPr/airo-nrf52840-boards/releases/download/v1.2.0/airo-nrf52840-boards-1.2.0.zip",
           "archiveFileName": "airo-nrf52840-boards-1.2.0.zip",
           "checksum": "SHA-256:df6f3330d77a3a916510c32ec756f92b10de09c84bc9d7a5c0f636c1cf60d00a",
           "size": "16999158",
@@ -115,12 +115,12 @@
             }
           ]
         },
-      	{
+        {
           "name": "IDLab-AIRO Boards",
           "architecture": "mbed_nano",
           "version": "1.1.0",
           "category": "AIRO",
-          "url": "https://github.com/RemkoPr/airo-nrf52840-boards/raw/main/releases/airo-nrf52840-boards-1.1.0.zip",
+          "url": "https://github.com/RemkoPr/airo-nrf52840-boards/releases/download/v1.1.0/airo-nrf52840-boards-1.1.0.zip",
           "archiveFileName": "airo-nrf52840-boards-1.1.0.zip",
           "checksum": "SHA-256:d81959265926c3fcf066f709fedcaa52ee47b52d10696938df816b37fd15d6df",
           "size": "15303418",
@@ -171,7 +171,7 @@
           "architecture": "mbed_nano",
           "version": "1.0.0",
           "category": "AIRO",
-          "url": "https://github.com/RemkoPr/airo-nrf52840-boards/raw/main/releases/airo-nrf52840-boards-1.0.0.zip",
+          "url": "https://github.com/RemkoPr/airo-nrf52840-boards/releases/download/v1.0.0/airo-nrf52840-boards-1.0.0.zip",
           "archiveFileName": "airo-nrf52840-boards-1.0.0.zip",
           "checksum": "SHA-256:b2a51e9cea7eeedb967f5885c2e34a5effc76530c0cde23f9547ed68879c4218",
           "size": "17492322",
